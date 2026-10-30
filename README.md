@@ -19,6 +19,7 @@ Each project has a README with a summary and a full write-up with screenshots.
 | [🔍 **Wazuh File Integrity Monitoring**](https://github.com/Gold-Adegbola/wazuh-file-integrity-monitoring) | Deployed an agent, fixed an enrollment problem and validated real-time FIM | Wazuh, VirtualBox, Windows 11 |
 | [🎣 **Cloudora Phishing Investigation**](https://github.com/Gold-Adegbola/Cloudora-Phishing-Investigation) | Investigated a phishing campaign and the account compromise that followed | Azure Data Explorer, KQL, Entra ID, VirusTotal, AbuseIPDB |
 | [📄 **Malicious Macro Investigation**](https://github.com/Gold-Adegbola/malicious-macro-investigation) | Investigated a malicious Word macro (Macro-ni) | Cyberchef, Olevba |
+| [🩺 **Alert Triage and Incident Management**](https://github.com/Gold-Adegbola/Alert-Triage-and-Incident-Management) | Turned Splunk alerts into ServiceNow incidents, investigated five tickets (three true positives, two false positives) and mapped them to ATT&CK | Splunk, SPL, ServiceNow, BOTS v1, AWS |
 
 ## 🎯 Practice and learning
 

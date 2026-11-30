@@ -20,8 +20,7 @@ Each project has a README with a summary and a full write-up with screenshots.
 | [🎣 **Cloudora Phishing Investigation**](https://github.com/Gold-Adegbola/Cloudora-Phishing-Investigation) | Investigated a phishing campaign and the account compromise that followed | Azure Data Explorer, KQL, Entra ID, VirusTotal, AbuseIPDB |
 | [📄 **Malicious Macro Investigation**](https://github.com/Gold-Adegbola/malicious-macro-investigation) | Investigated a malicious Word macro (Macro-ni) | Cyberchef, Olevba |
 | [🩺 **Alert Triage and Incident Management**](https://github.com/Gold-Adegbola/Alert-Triage-and-Incident-Management) | Turned Splunk alerts into ServiceNow incidents, investigated five tickets (three true positives, two false positives) and mapped them to ATT&CK | Splunk, SPL, ServiceNow, BOTS v1, AWS |
-
-## 🎯 Practice and learning
+| [🛡️ **AD Security Hardening and Vulnerability Assessment Lab**](https://github.com/Gold-Adegbola/ad-security-hardening-vuln-assessment-lab.git) | Built a Windows domain, created OUs, users and Group Policies, scanned it with Nessus, fixed the findings with patching and GPOs, and hardened password and lockout policy | Windows Server 2022, Active Directory, Group Policy, Nessus, PowerShell, VirtualBox |
 
 I keep building hands-on skills on [TryHackMe](https://tryhackme.com/p/adegbolagoldishola) and Blue Team Labs Online, alongside my own lab work.
 
